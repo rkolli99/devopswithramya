@@ -9,7 +9,7 @@ author: "Ramya Kolli"
 
 > **Azure DevOps Pipeline Errors — Series**
 > 1. **Pipeline does not have permissions** ← you are here
-> 2. No agent found in pool *(coming soon)*
+> 2. [No agent found in pool](/posts/azure-devops-no-agent-found-in-pool/)
 > 3. No hosted parallelism has been purchased or granted *(coming soon)*
 > 4. Job ran longer than the maximum time *(coming soon)*
 > 5. TF401019: Git repository does not exist *(coming soon)*
@@ -220,4 +220,4 @@ Use a PAT scoped as narrowly as possible, and keep it in a secret variable or Ke
 
 ---
 
-*Next in the series: **No agent found in pool** — why your job sits in "Waiting for an available agent", and how to find out which agent capability is missing.*
+*Next in the series: **[No agent found in pool](/posts/azure-devops-no-agent-found-in-pool/)** — why your job sits in "Waiting for an available agent", and how to find out which agent capability is missing.*
