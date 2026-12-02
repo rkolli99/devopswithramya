@@ -10,7 +10,7 @@ author: "Ramya Kolli"
 > **Azure DevOps Pipeline Errors — Series**
 > 1. **Pipeline does not have permissions** ← you are here
 > 2. [No agent found in pool](/posts/azure-devops-no-agent-found-in-pool/)
-> 3. No hosted parallelism has been purchased or granted *(coming soon)*
+> 3. [No hosted parallelism has been purchased or granted](/posts/azure-devops-no-hosted-parallelism/)
 > 4. Job ran longer than the maximum time *(coming soon)*
 > 5. TF401019: Git repository does not exist *(coming soon)*
 > 6. Template and YAML errors *(coming soon)*

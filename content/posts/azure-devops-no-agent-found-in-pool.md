@@ -10,7 +10,7 @@ author: "Ramya Kolli"
 > **Azure DevOps Pipeline Errors — Series**
 > 1. [Pipeline does not have permissions](/posts/azure-devops-pipeline-does-not-have-permissions/)
 > 2. **No agent found in pool** ← you are here
-> 3. No hosted parallelism has been purchased or granted *(coming soon)*
+> 3. [No hosted parallelism has been purchased or granted](/posts/azure-devops-no-hosted-parallelism/)
 > 4. Job ran longer than the maximum time *(coming soon)*
 > 5. TF401019: Git repository does not exist *(coming soon)*
 > 6. Template and YAML errors *(coming soon)*
@@ -144,7 +144,7 @@ Nothing is broken. You have more jobs than capable agents.
 - Add more agents, or switch to **Azure Virtual Machine Scale Set agents**, which scale out when the queue grows.
 - If only **one** agent has a rare capability, every job that needs it queues behind that one agent. Install the tool on more agents.
 
-If the message mentions **parallelism** instead of "other requests", the limit is your parallel job count, not your agents — that's Part 3 of this series.
+If the message mentions **parallelism** instead of "other requests", the limit is your parallel job count, not your agents — that's [Part 3](/posts/azure-devops-no-hosted-parallelism/) of this series.
 
 ### 5. The agent is too old (`Agent.Version -gtVersion`)
 
@@ -226,4 +226,4 @@ Remove the `maven` capability afterwards — on a real build agent, a capability
 
 ---
 
-*Next in the series: **No hosted parallelism has been purchased or granted** — what parallel jobs are, why new organizations get this error, and how to get a free grant.*
+*Next in the series: **[No hosted parallelism has been purchased or granted](/posts/azure-devops-no-hosted-parallelism/)** — what parallel jobs are, why new organizations get this error, and how to get a free grant.*
